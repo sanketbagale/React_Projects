@@ -1,0 +1,11 @@
+
+
+
+/* App.css */
+body, #root {
+  display: flex;
+  justify-content: center; /* horizontal center */
+  align-items: center;     /* vertical center */
+  height: 100vh;           /* full screen */
+  margin: 0;
+}
